@@ -35,7 +35,7 @@ export default function AdminLoginClient() {
   };
 
   return (
-    <div className="min-h-screen bg-[#ffffff] dark:bg-[#0e0e0e] text-[#111111] dark:text-[#e0e0e0] flex items-center justify-center p-4">
+    <div className="min-h-screen bg-[var(--background)] text-[var(--foreground)] flex items-center justify-center p-4">
       <div className="max-w-md w-full border-2 border-[#333] dark:border-[#666] bg-[#f6f6f4] dark:bg-[#141414]">
         <div className="bg-[#2b2b2b] text-white px-4 py-2.5 font-sans font-bold text-xs tracking-wider uppercase flex justify-between items-center">
           <span>FOSS Club KIET // Visual CMS Login</span>

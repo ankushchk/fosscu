@@ -56,7 +56,7 @@ export default function GalleryView({
 
   return (
     <section className="lwn-view">
-      <div className="bg-[#f0ede6] dark:bg-[#1a1a1a] border-y border-[#333] dark:border-[#555] px-3 py-1 mb-4 flex justify-between items-center text-xs font-sans gap-2">
+      <div className="lwn-section-bar mb-4 flex justify-between items-center text-xs font-sans gap-2">
         <span className="font-bold uppercase tracking-wider">Photo Desk // Club Gallery</span>
         <div className="flex items-center gap-2">
           {isEditing && (

@@ -403,7 +403,7 @@ export default function GazetteClient({
   });
 
   return (
-    <div className="bg-[#ffffff] dark:bg-[#0e0e0e] text-[#111111] dark:text-[#e0e0e0] min-h-screen">
+    <div className="bg-[var(--background)] text-[var(--foreground)] min-h-screen">
       {/* ADMIN VISUAL EDITOR TOP TOOLBAR */}
       {adminLoggedIn && (
         <div className="sticky top-0 z-50 bg-[#1b1b1b] text-[#f0f0f0] border-b-2 border-[#b58900] px-3 py-2 text-xs font-sans shadow-md">
@@ -543,11 +543,11 @@ export default function GazetteClient({
         <header
           className={`sticky ${
             adminLoggedIn ? "top-[42px]" : "top-0"
-          } z-30 bg-[#ffffff] dark:bg-[#0e0e0e] pt-4 pb-2 mb-4 border-b-2 border-[#333333] dark:border-[#666666]`}
+          } z-30 bg-[var(--background)]/95 backdrop-blur-sm pt-5 pb-3 mb-6 border-b border-[var(--foreground)]`}
         >
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
             <div className="flex-1">
-              <h1 className="text-3xl sm:text-4xl font-serif font-bold text-[#000000] dark:text-[#ffffff] tracking-tight">
+              <h1 className="text-3xl sm:text-4xl font-serif font-bold tracking-tight">
                 <EditableText
                   value={site.masthead.title}
                   editable={isEditing}
@@ -559,7 +559,7 @@ export default function GazetteClient({
                   }
                 />
               </h1>
-              <div className="text-xs font-serif italic text-[#555555] dark:text-[#aaaaaa] mt-0.5">
+              <div className="text-xs font-serif italic text-[var(--muted)] mt-1">
                 <EditableText
                   value={site.masthead.subtitle}
                   editable={isEditing}
@@ -574,25 +574,22 @@ export default function GazetteClient({
               </div>
             </div>
 
-            <div className="flex items-center gap-3 text-xs font-sans">
-              <span className="text-[#666666] dark:text-[#888888]">
-                <strong>{todayDate || "August 2026"}</strong>
-              </span>
-              <span>•</span>
+            <div className="flex items-center gap-4 text-xs font-sans text-[var(--muted)]">
+              <span>{todayDate || "August 2026"}</span>
               <button
                 onClick={toggleDarkMode}
-                className="border border-[#777] px-1.5 py-0.5 rounded text-[11px] font-mono hover:bg-[#eee] dark:hover:bg-[#222]"
+                className="hover:text-[var(--foreground)] transition-colors"
                 aria-label="Toggle dark mode"
               >
-                <span>{isDark ? "☀️ Light" : "🌙 Dark"}</span>
+                {isDark ? "Light" : "Dark"}
               </button>
               {!adminLoggedIn && (
                 <button
                   onClick={() => setShowLoginModal(true)}
-                  className="border border-[#777] px-1.5 py-0.5 rounded text-[11px] font-mono hover:bg-[#eee] dark:hover:bg-[#222] text-[#555] dark:text-[#aaa]"
+                  className="hover:text-[var(--foreground)] transition-colors"
                   title="Admin Login"
                 >
-                  🔒 Admin
+                  Admin
                 </button>
               )}
             </div>
@@ -882,12 +879,12 @@ export default function GazetteClient({
             )}
 
             {/* Sidebar Box 4: Discord Access */}
-            <div className="lwn-sidebar-box text-center p-2">
+            <div className="lwn-sidebar-box">
               <a
                 href={site.discordUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block bg-[#222] text-[#fff] dark:bg-[#333] hover:bg-[#000] text-xs font-sans font-bold px-2 py-1 border border-[#000]"
+                className="block text-center border border-[var(--foreground)] text-xs font-sans font-semibold px-3 py-2 hover:bg-[var(--foreground)] hover:text-[var(--background)] transition-colors"
               >
                 Join Discord ↗
               </a>
@@ -912,8 +909,8 @@ export default function GazetteClient({
             {/* VIEW 1: Front Page */}
             {activeView === "frontpage" && (
               <section className="lwn-view">
-                <div className="bg-[#f0ede6] dark:bg-[#1a1a1a] border-y border-[#333] dark:border-[#555] px-3 py-1 mb-4 flex justify-between items-center text-xs font-sans">
-                  <span className="font-bold uppercase tracking-wider text-[#333] dark:text-[#ddd]">
+                <div className="lwn-section-bar mb-4 flex justify-between items-center text-xs font-sans">
+                  <span className="font-semibold uppercase tracking-wider">
                     Weekly Edition • Front Page
                   </span>
                   <div className="flex items-center gap-2">
@@ -1378,7 +1375,7 @@ export default function GazetteClient({
             {/* VIEW 2: Weekly Meetups & Week-by-Week Gists */}
             {activeView === "weekly" && (
               <section className="lwn-view">
-                <div className="bg-[#f0ede6] dark:bg-[#1a1a1a] border-y border-[#333] dark:border-[#555] px-3 py-1 mb-4 flex justify-between items-center text-xs font-sans">
+                <div className="lwn-section-bar mb-4 flex justify-between items-center text-xs font-sans">
                   <span className="font-bold uppercase tracking-wider">
                     Club Log // Weekly Meetups &amp; Session Gists
                   </span>
@@ -1684,7 +1681,7 @@ export default function GazetteClient({
             {/* VIEW 3: Monthly Research Paper Reading Circle */}
             {activeView === "papers" && (
               <section className="lwn-view">
-                <div className="bg-[#f0ede6] dark:bg-[#1a1a1a] border-y border-[#333] dark:border-[#555] px-3 py-1 mb-4 flex justify-between items-center text-xs font-sans">
+                <div className="lwn-section-bar mb-4 flex justify-between items-center text-xs font-sans">
                   <span className="font-bold uppercase tracking-wider">
                     Research Circle // Monthly Papers &amp; Gists
                   </span>
@@ -2089,7 +2086,7 @@ export default function GazetteClient({
             {/* VIEW 4: Bootcamp Details */}
             {activeView === "bootcamp" && (
               <section className="lwn-view">
-                <div className="bg-[#f0ede6] dark:bg-[#1a1a1a] border-y border-[#333] dark:border-[#555] px-3 py-1 mb-4 flex justify-between items-center text-xs font-sans">
+                <div className="lwn-section-bar mb-4 flex justify-between items-center text-xs font-sans">
                   <span className="font-bold uppercase tracking-wider">
                     <EditableText
                       value={site.bootcamp.bannerLabel}
@@ -2303,7 +2300,7 @@ export default function GazetteClient({
             {/* VIEW 5: Groff Manual Page (man fossc) */}
             {activeView === "manpage" && (
               <section className="lwn-view">
-                <div className="bg-[#f0ede6] dark:bg-[#1a1a1a] border-y border-[#333] dark:border-[#555] px-3 py-1 mb-4 flex justify-between items-center text-xs font-mono font-bold">
+                <div className="lwn-section-bar mb-4 flex justify-between items-center text-xs font-mono font-bold">
                   <span>FOSSC(1)</span>
                 </div>
 
@@ -2487,7 +2484,7 @@ export default function GazetteClient({
             {/* VIEW 6: Members */}
             {activeView === "officers" && (
               <section className="lwn-view">
-                <div className="bg-[#f0ede6] dark:bg-[#1a1a1a] border-y border-[#333] dark:border-[#555] px-3 py-1 mb-4 flex justify-between items-center text-xs font-sans font-bold">
+                <div className="lwn-section-bar mb-4 flex justify-between items-center text-xs font-sans font-bold">
                   <span>MEMBERS</span>
                   <div className="flex items-center gap-2">
                     {isEditing && (
@@ -2669,7 +2666,7 @@ export default function GazetteClient({
             {/* VIEW 7: Discord Community Hub */}
             {activeView === "discord" && (
               <section className="lwn-view">
-                <div className="bg-[#f0ede6] dark:bg-[#1a1a1a] border-y border-[#333] dark:border-[#555] px-3 py-1 mb-4 flex justify-between items-center text-xs font-sans font-bold">
+                <div className="lwn-section-bar mb-4 flex justify-between items-center text-xs font-sans font-bold">
                   <span>COMMUNITY // DISCORD HUB</span>
                   <span>Real-time Chat</span>
                 </div>

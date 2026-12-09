@@ -3,50 +3,71 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #111111;
+  --background: #fcfcfa;
+  --foreground: #1c1c1c;
+  --muted: #6b6b6b;
+  --rule: #e4e2dc;
+  --link: #2a4d8f;
+  --surface: #f4f3ef;
 }
 
 .dark {
-  --background: #0e0e0e;
-  --foreground: #e0e0e0;
+  --background: #111111;
+  --foreground: #e2e2e2;
+  --muted: #8f8f8f;
+  --rule: #2a2a2a;
+  --link: #8fb0e8;
+  --surface: #181818;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
   font-family: Georgia, "Times New Roman", Times, serif;
-  line-height: 1.5;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-/* Classic LWN.net layout & typography overrides */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+::selection {
+  background: #e9e3c8;
+  color: #1c1c1c;
+}
+.dark ::selection {
+  background: #3a3628;
+  color: #f2f2f2;
+}
+
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+
+/* Sidebar sections: a small label over a hairline, no boxes */
 .lwn-sidebar-box {
-  border: 1px solid #999;
-  background-color: #f6f6f4;
-  margin-bottom: 12px;
+  margin-bottom: 28px;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-size: 13px;
 }
-.dark .lwn-sidebar-box {
-  border-color: #444;
-  background-color: #141414;
-}
 
 .lwn-sidebar-title {
-  background-color: #2b2b2b;
-  color: #ffffff;
-  padding: 3px 8px;
-  font-weight: bold;
-  font-size: 12px;
-  letter-spacing: 0.5px;
-}
-.dark .lwn-sidebar-title {
-  background-color: #000000;
-  border-bottom: 1px solid #333;
+  color: var(--muted);
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 600;
+  font-size: 10.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
 }
 
 .lwn-sidebar-body {
-  padding: 6px 8px;
+  padding-top: 10px;
 }
 
 .lwn-sidebar-list {
@@ -55,36 +76,33 @@ body {
   margin: 0;
 }
 .lwn-sidebar-list li {
-  padding: 2px 0;
-  border-bottom: 1px dotted #ccc;
-}
-.dark .lwn-sidebar-list li {
-  border-bottom: 1px dotted #333;
-}
-.lwn-sidebar-list li:last-child {
-  border-bottom: none;
+  padding: 3px 0;
 }
 
 .lwn-link {
-  color: #003399;
+  color: var(--link);
   text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
   cursor: pointer;
-}
-.dark .lwn-link {
-  color: #66b2ff;
+  transition: color 0.15s, text-decoration-color 0.15s;
 }
 .lwn-link:hover {
-  color: #cc0000;
-}
-.dark .lwn-link:hover {
-  color: #ff9999;
+  color: var(--foreground);
+  text-decoration-color: currentColor;
 }
 
 .lwn-article-box {
-  border-bottom: 1px solid #ddd;
-  padding-bottom: 20px;
-  margin-bottom: 24px;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 28px;
+  margin-bottom: 32px;
 }
-.dark .lwn-article-box {
-  border-bottom-color: #333;
+
+/* Thin rule with a small caps label at the top of each view */
+.lwn-section-bar {
+  border-bottom: 1px solid var(--rule);
+  padding: 0 0 6px;
+  color: var(--muted);
+  letter-spacing: 0.06em;
 }

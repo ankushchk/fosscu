@@ -1,0 +1,594 @@
+{
+  "manpage": {
+    "rows": [
+      {
+        "id": "row-1",
+        "venue": "Room H808 or H108 (confirm on Discord once temporarily)",
+        "cadence": "Daily Hours",
+        "schedule": "Everyday after classes"
+      },
+      {
+        "id": "row-2",
+        "venue": "General meetings & lightning talks",
+        "cadence": "Weekly Sync",
+        "schedule": "Every Tuesday @ 5:00 PM"
+      },
+      {
+        "id": "row-3",
+        "venue": "Research papers across computer science",
+        "cadence": "Paper Group",
+        "schedule": "Monthly"
+      }
+    ],
+    "nameDesc": "fossc - FOSS Club KIET operational handbook and gateway",
+    "synopsis": "fossc [--discord] [--bootcamp] [--meeting tuesday-5pm] [--research-paper] [command]",
+    "discordUrl": "https://discord.gg/JK272Ef8Pm",
+    "description": "FOSS Club KIET is the student-led software freedom collective at KIET Deemed To Be University. We run open labs in Room H808 or H108 (confirm on Discord once temporarily) every day after class hours conclude.",
+    "venueFooter": "Room H808 or H108 (confirm on Discord once temporarily), CSE-AI / AI&ML Dept, KIET"
+  },
+  "members": {
+    "list": [
+      {
+        "id": "mem-1",
+        "name": "Deepak Anand",
+        "github": "arcceus",
+        "discord": "arcceus"
+      },
+      {
+        "id": "mem-2",
+        "name": "Vansh Sahay",
+        "github": "VanshSahay",
+        "discord": "vansh_sahay"
+      },
+      {
+        "id": "mem-3",
+        "name": "Nikhil",
+        "github": "badnikhil",
+        "discord": "badnikhil"
+      },
+      {
+        "id": "mem-4",
+        "name": "Aiman Singh",
+        "github": "ai-man-codes",
+        "discord": "aiman04642"
+      }
+    ],
+    "subtitle": "Details for the members of FOSS Club KIET.",
+    "academicYear": "Academic Year 2026-27"
+  },
+  "bootcamp": {
+    "intro": "A beginner-friendly session where you won't just learn Linux, you'll play it. Explore an abandoned system in our browser adventure, uncover hidden files, unlock gates, and learn how to start contributing to open source this semester.",
+    "title": "Linux Basics & Open-Source History Bootcamp (September 9)",
+    "venue": "Room H106, KIET",
+    "modules": [
+      {
+        "id": "mod-1",
+        "title": "Module 1: Linux Fundamentals",
+        "number": 1,
+        "description": "Core CLI navigation, filesystem hierarchy exploration, and essential command-line utilities."
+      },
+      {
+        "id": "mod-2",
+        "title": "Module 2: Open-Source History",
+        "number": 2,
+        "description": "The evolution of FOSS culture, open collaboration philosophy, and community onboarding for the semester."
+      },
+      {
+        "id": "mod-3",
+        "title": "Module 3: Browser-based Linux Quest",
+        "number": 3,
+        "description": "A browser-based terminal puzzle adventure: explore an abandoned system, spot misleading clues, unlock gates, and mint a completion certificate."
+      }
+    ],
+    "copyText": "Linux Basics & Open-Source History Bootcamp by FOSS CLUB KIET\nDate: September 9, 2026\nVenue: Room H106, KIET\nCurriculum: Linux Fundamentals, Open-Source History, Browser-based Linux Quest\nDiscord: https://discord.gg/JK272Ef8Pm",
+    "dateLabel": "September 9, 2026",
+    "bannerLabel": "Event Dossier // Linux Basics & Open-Source History Bootcamp",
+    "dateAndTime": "September 9, 2026 (17:00 - 20:30)",
+    "prerequisites": "Absolute beginners welcome. Bring a laptop with a modern web browser and a Google account. Nothing to install."
+  },
+  "masthead": {
+    "title": "FOSS Club KIET",
+    "subtitle": "Published weekly by the FOSS Club at KIET Deemed to be University • Room H808, CSE-AI/AI&ML Dept"
+  },
+  "updatedAt": "2026-11-19T13:22:32.705Z",
+  "discordHub": {
+    "title": "FOSS Club KIET Discord Community",
+    "subtitle": "Connect with 200+ fellow KIET Linux enthusiasts and developers.",
+    "cardTitle": "Join the Official Server",
+    "buttonLabel": "discord.gg/JK272Ef8Pm ↗",
+    "description": "Get immediate assistance with Linux installations, receive workshop announcements, collaborate on open source repositories, and participate in paper reading discussions."
+  },
+  "discordUrl": "https://discord.gg/JK272Ef8Pm",
+  "recruitment": {
+    "status": "closed",
+    "applyUrl": "https://dour-flavor-be8.notion.site/3f07bdec119682f99724815017133229",
+    "closedNotice": "Recruitment for the current cycle has concluded. Our open labs (Room H808/H108) and weekly Tuesday 5:00 PM meetups remain open to every curious student—drop in anytime!",
+    "sidebarLabelOpen": "Recruitment (Live) ↗",
+    "sidebarLabelClosed": "Recruitment (Closed)"
+  },
+  "paperReading": {
+    "sessions": [
+      {
+        "id": "session-oct-2026",
+        "date": "Thursday, October 1, 2026 (5:15 PM onwards)",
+        "intro": "Our monthly reading circle gathers to dissect two foundational systems papers covering relational database internals and highly available distributed key-value stores.",
+        "venue": "AI Skills Lab",
+        "papers": [
+          {
+            "id": "paper-db-arch",
+            "gist": "An end-to-end architectural tour of modern relational DBMS internals: process models, query parsing & optimization, B-Tree storage engines, buffer pool management, and ACID transaction locking/ARIES recovery.",
+            "year": "2007",
+            "title": "Architecture of a Database System",
+            "pdfUrl": "https://dsf.berkeley.edu/papers/fntdb07-architecture.pdf",
+            "authors": "Joseph M. Hellerstein, Michael Stonebraker, and James Hamilton"
+          },
+          {
+            "id": "paper-dynamo",
+            "gist": "The seminal distributed systems paper that pioneered always-writable storage at scale using consistent hashing with virtual nodes, vector clocks for causal versioning, sloppy quorums, hinted handoff, and Merkle-tree anti-entropy.",
+            "year": "2007",
+            "title": "Dynamo: Amazon's Highly Available Key-value Store",
+            "pdfUrl": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+            "authors": "Giuseppe DeCandia et al."
+          }
+        ],
+        "status": "upcoming",
+        "monthLabel": "October 2026 Session • Distributed Systems & Storage Engines"
+      }
+    ],
+    "subtitle": "Monthly deep-dives into foundational computer science, systems, and AI research papers.",
+    "defaultChannel": "#plans-and-projects on Discord"
+  },
+  "announcements": [
+    {
+      "id": "recruitment",
+      "date": "September 23, 2026",
+      "order": 0,
+      "title": "Recruitment Concluded for Current Cycle",
+      "hidden": false,
+      "content": [
+        "We're recruiting 1st & 2nd year students. If you're interested in technology, open source, or simply enjoy learning, experimenting, and building things, we'd love to hear from you.",
+        "YOU LIKE SOMETHING? Share it with us. Maybe you've been learning something, building something, or just going down a rabbit hole because you wanted to know how it works. Bring it along. We love learning from each other, and we love sharing what we know."
+      ],
+      "actionUrl": "https://dour-flavor-be8.notion.site/3f07bdec119682f99724815017133229",
+      "actionText": "[View Recruitment Details & Apply on Notion →]",
+      "venueOrDetails": "Applications Closed • Open Labs & Weekly Meetups Open to All"
+    },
+    {
+      "id": "sync",
+      "date": "August 22, 2026",
+      "order": 1,
+      "title": "Weekly Club Sync Every Tuesday at 5:00 PM",
+      "hidden": false,
+      "content": [
+        "Welcome to all new and returning members of FOSS Club KIET! Our primary weekly meeting takes place every Tuesday at 5:00 PM in Room H808 or H108 (confirm on Discord once temporarily). During these sessions, members share lightning talks on recent open source discoveries, review pull requests, and plan upcoming project sprints.",
+        "Additionally, our space is open daily right after your classes conclude. Drop in anytime to work, discuss or ideate."
+      ],
+      "actionText": "[View Weekly Meetup Logs & Gists →]",
+      "actionView": "weekly",
+      "venueOrDetails": "Venue: Room H808 or H108 (confirm on Discord once temporarily), CSE-AI / AI&ML Dept"
+    },
+    {
+      "id": "paper-reading",
+      "date": "September 30, 2026",
+      "order": 2,
+      "title": "Monthly Research Paper Reading Circle",
+      "hidden": false,
+      "content": [
+        "Our monthly reading circle gathers to dissect seminal research papers across computer science. Our next session is scheduled for Thursday, October 1, 2026, starting at 5:15 PM onwards in the AI Skills Lab.",
+        "We will be discussing two landmark systems papers:",
+        "1. \"Architecture of a Database System\" by Joseph M. Hellerstein, Michael Stonebraker, and James Hamilton (2007) — an architectural exploration of modern relational database management systems, covering storage engines, query processors, and transaction managers.",
+        "2. \"Dynamo: Amazon's Highly Available Key-value Store\" by Giuseppe DeCandia et al. (2007) — the seminal distributed systems paper introducing consistent hashing, vector clocks, sloppy quorums, and anti-entropy for high-availability distributed storage.",
+        "All students and enthusiasts interested in databases, distributed systems, and open technical discussions are welcome to attend. Further discussion and paper links are available on our Discord server in the #plans-and-projects channel."
+      ],
+      "actionText": "[View All Monthly Paper Titles & Gists →]",
+      "actionView": "papers",
+      "venueOrDetails": "Date: Thursday, October 1, 2026 (5:15 PM onwards) • Venue: AI Skills Lab"
+    },
+    {
+      "id": "bootcamp",
+      "date": "August 20, 2026",
+      "order": 3,
+      "title": "Linux Basics & Open-Source History Bootcamp Scheduled for September 9",
+      "hidden": false,
+      "content": [
+        "FOSS Club KIET is proud to announce our upcoming Linux Basics & Open-Source History Bootcamp on September 9, 2026 (17:00 - 20:30) in Room H106, KIET. A beginner-friendly session where you won't just learn Linux, you'll play it. Explore an abandoned system in our browser adventure, uncover hidden files, unlock gates, and learn how to start contributing to open source this semester.",
+        "Modules will cover Linux Fundamentals (core CLI navigation, filesystem hierarchy, and essential utilities), Open-Source History, and our browser-based Linux quest puzzle adventure. Absolute beginners welcome - bring a laptop with a modern web browser and a Google account. Nothing to install."
+      ],
+      "actionText": "[View Full Bootcamp Schedule & Modules →]",
+      "actionView": "bootcamp",
+      "venueOrDetails": "Date: September 9, 2026 (17:00 - 20:30) • Venue: Room H106, KIET"
+    }
+  ],
+  "weeklyMeetups": {
+    "items": [],
+    "subtitle": "Week-by-week log of lightning talks, discussions, and project sprints.",
+    "defaultTimeAndVenue": "Every Tuesday @ 5:00 PM IST • Room H808 / H108"
+  },
+  "sidebarSchedule": [
+    {
+      "id": "sched-1",
+      "label": "Daily Open Hours:",
+      "value": "Everyday after classes"
+    },
+    {
+      "id": "sched-2",
+      "label": "Weekly Meetup:",
+      "value": "Tuesdays @ 5:00 PM IST"
+    },
+    {
+      "id": "sched-3",
+      "label": "Club Room Location:",
+      "value": "Room H808 or H108 (confirm on Discord once temporarily)"
+    },
+    {
+      "id": "sched-4",
+      "label": "Paper Reading:",
+      "value": "Monthly discussion date varies"
+    }
+  ],
+  "gallery": {
+    "subtitle": "Snapshots from our meetups, bootcamps, rush week and paper reading circles.",
+    "albums": [
+      {
+        "id": "rush-week-day-3",
+        "title": "Rush Week — Day 3",
+        "date": "December 8, 2026",
+        "description": "Day three of rush week: processes, threads and scheduling on the board.",
+        "photos": [
+          {
+            "id": "rush-week-day-3-1",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-3/1boQAg_5eBOnGRCVSBKeVXCHR-_ANc1Bl.jpg"
+          },
+          {
+            "id": "rush-week-day-3-2",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-3/1z-n4XOl2_aPXYeTYLEp7UIgD3UVEpB5F.jpg"
+          },
+          {
+            "id": "rush-week-day-3-3",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-3/1kDS-WxxPQgaD7qSROTMaRxV5Ws8oau4q.jpg"
+          },
+          {
+            "id": "rush-week-day-3-4",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-3/1HwV6NvjHn51laCqd59ROE8s7ULIqeQ6B.jpg"
+          },
+          {
+            "id": "rush-week-day-3-5",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-3/1L-RwdTnT4y-dlLA-VOyPHBwr2K5mA3kC.jpg"
+          },
+          {
+            "id": "rush-week-day-3-6",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-3/1vDaYq2GFyqp1C9-BbstPyzxMxM5oqxhA.jpg"
+          },
+          {
+            "id": "rush-week-day-3-7",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-3/1IXR67ovZ96hNqxCqI3kZYA-axQ6UmMG5.jpg"
+          },
+          {
+            "id": "rush-week-day-3-8",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-3/1Jy53UU9jO21TBK7NkaD0040U1iEQDChk.jpg"
+          },
+          {
+            "id": "rush-week-day-3-9",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-3/1yYSzTzCq3A5Tg3hVx-1qWUGOkCG4SdM5.jpg"
+          }
+        ]
+      },
+      {
+        "id": "rush-week-day-2",
+        "title": "Rush Week — Day 2",
+        "date": "December 2026",
+        "description": "Day two of rush week.",
+        "photos": [
+          {
+            "id": "rush-week-day-2-1",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-2/1U7pNQ4eSOf9AVodKPeJ10mQahC4xQ22q.jpg"
+          },
+          {
+            "id": "rush-week-day-2-2",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-2/1l5bG_9pNft42058gNnBb3jZkx1Rl0uwl.jpg"
+          },
+          {
+            "id": "rush-week-day-2-3",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-2/1UsjfwJz1RtcuBoE-Q9o-jfJoYJXJ2T9n.jpg"
+          },
+          {
+            "id": "rush-week-day-2-4",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-2/1ml2vdj7zua6N_mgUC-B7ZFr5g8obsrrh.jpg"
+          },
+          {
+            "id": "rush-week-day-2-5",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-2/1TDCgKceOeCJl_jcQS_SngYvOLpI5UWUH.jpg"
+          },
+          {
+            "id": "rush-week-day-2-6",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-2/1mnTiv_5hdO986T-qTVVTPyLGS3Uoo8AN.jpg"
+          },
+          {
+            "id": "rush-week-day-2-7",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-2/1CnGQzIZg-D1m0TlmzphM4OLsETy0RqdA.jpg"
+          },
+          {
+            "id": "rush-week-day-2-8",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-2/17Dp_JFvYpzslZFdRoY4sLZvL8MGgsEH6.jpg"
+          },
+          {
+            "id": "rush-week-day-2-9",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-2/1tki-4j1hDlgtUZJxGqPRFFdnYGO3vyps.jpg"
+          }
+        ]
+      },
+      {
+        "id": "rush-week-day-1",
+        "title": "Rush Week — Day 1",
+        "date": "December 2026",
+        "description": "Kicking off rush week.",
+        "photos": [
+          {
+            "id": "rush-week-day-1-1",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-1/13pzxeU7aPpvSPBcwQrrB_ybZfZ2ZYWCw.jpg"
+          },
+          {
+            "id": "rush-week-day-1-2",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-1/1Ais_oU55v0vxj9AkEBpYNwsG3hbNFewH.jpg"
+          },
+          {
+            "id": "rush-week-day-1-3",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-1/1CWeMwbRtzmCB-exaISkg0ls4PsmKF2Qt.jpg"
+          },
+          {
+            "id": "rush-week-day-1-4",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-1/1OJn-E-JeYN9SN_Wv1UgzIpuoAqSyVEVV.jpg"
+          },
+          {
+            "id": "rush-week-day-1-5",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-1/1sjEzczxrl6zlJk8yc2Ri4OSJgM4fXfGW.jpg"
+          },
+          {
+            "id": "rush-week-day-1-6",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/rush-week-day-1/1y8TPrlrHRR-g9xDlyTN56aax6CnDr45G.jpg"
+          }
+        ]
+      },
+      {
+        "id": "paper-reading-databases",
+        "title": "Paper Reading Circle — Databases",
+        "date": "October 1, 2026",
+        "description": "October reading circle: Architecture of a Database System and Amazon's Dynamo.",
+        "photos": [
+          {
+            "id": "paper-reading-databases-1",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-databases/14pu9cfKugRMEo9qQx_mTJAFQ5N1k5Yzb.jpg"
+          },
+          {
+            "id": "paper-reading-databases-2",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-databases/1Z8N524InSIlDN4K_otaY6siwhDEpJDIg.jpg"
+          },
+          {
+            "id": "paper-reading-databases-3",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-databases/1gGeRQ-iDI2DVs1PQjBgfPibjbqDj1XtR.jpg"
+          },
+          {
+            "id": "paper-reading-databases-4",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-databases/1ncfXn3nFTpeIgQMuarSGKxB9Zb9HZBYL.jpg"
+          },
+          {
+            "id": "paper-reading-databases-5",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-databases/1QBj5XfOL_49QD-qS6dyGP49TSPc4b7Tp.jpg"
+          },
+          {
+            "id": "paper-reading-databases-6",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-databases/1h_oQDRbG1bKPkgtDqzS3McH_FonnCPqq.jpg"
+          }
+        ]
+      },
+      {
+        "id": "linux-bootcamp",
+        "title": "Linux Basics & Open-Source History Bootcamp",
+        "date": "September 9, 2026",
+        "description": "A packed lab for the Linux bootcamp: the browser adventure, hidden files, and first steps toward contributing.",
+        "photos": [
+          {
+            "id": "linux-bootcamp-1",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/linux-bootcamp/1gpKqmGedza1WZLKuJJ6RU0w4uLRFOfQW.jpg"
+          },
+          {
+            "id": "linux-bootcamp-2",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/linux-bootcamp/1Iehp53NicaCGK4FIfLy5cWul52yU0UNt.jpg"
+          },
+          {
+            "id": "linux-bootcamp-3",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/linux-bootcamp/1P9laxtkSLg17u670otquyQ_PmzilZ3rP.jpg"
+          },
+          {
+            "id": "linux-bootcamp-4",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/linux-bootcamp/1O_LPdCtpq0V0LMqYPhNHCynH5uW052VD.jpg"
+          }
+        ]
+      },
+      {
+        "id": "recruitment-meet",
+        "title": "Recruitment Meet",
+        "date": "September 1, 2026",
+        "description": "Meeting the new batch of FOSS Club KIET members.",
+        "photos": [
+          {
+            "id": "recruitment-meet-1",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/recruitment-meet/1IkjXThJ-ThZ4F1K_hrkGGsnsAc_P-9ds.jpg"
+          },
+          {
+            "id": "recruitment-meet-2",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/recruitment-meet/1-_dgIEkr-eMnVP8b_RzUN_fPr8mjdYmT.jpg"
+          },
+          {
+            "id": "recruitment-meet-3",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/recruitment-meet/1vNPCCPIZT0P4pkamh4xQbOG8KGy6n-qm.jpg"
+          },
+          {
+            "id": "recruitment-meet-4",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/recruitment-meet/1C2RbeH_GyynFaEM71Xf5IIHxdL-XFb09.jpg"
+          },
+          {
+            "id": "recruitment-meet-5",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/recruitment-meet/1Z_iFnTSMW9GNKwN4NQV1hOpIbUrw1z4J.jpg"
+          },
+          {
+            "id": "recruitment-meet-6",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/recruitment-meet/12UWEAQnY78zs06IsVA9xamAgDvKmmrCq.jpg"
+          },
+          {
+            "id": "recruitment-meet-7",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/recruitment-meet/1Z8-p3H7j7WhywBRHw-1MnW3NZQS0lXhQ.jpg"
+          },
+          {
+            "id": "recruitment-meet-8",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/recruitment-meet/197on39qkUv9dkCw3TriX9q1-wX_ySxh_.jpg"
+          },
+          {
+            "id": "recruitment-meet-9",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/recruitment-meet/1-hHeyoHWt0dUh8opb898rsy8Z8AHr9BR.jpg"
+          }
+        ]
+      },
+      {
+        "id": "paper-reading-unix",
+        "title": "Paper Reading Circle — The UNIX Time-Sharing System",
+        "date": "August 2026",
+        "description": "Reading circle on The UNIX Time-Sharing System.",
+        "photos": [
+          {
+            "id": "paper-reading-unix-1",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1IBZIKiRTx64_VLxGGvvVgfCml-ZindoD.jpg"
+          },
+          {
+            "id": "paper-reading-unix-2",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/19uE7vAuvicV_heZvvMpCtwWXAwlvgyAX.jpg"
+          },
+          {
+            "id": "paper-reading-unix-3",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1uIUC0bbYaeJEh-0u0ADBCF3gyOFLQyAZ.jpg"
+          },
+          {
+            "id": "paper-reading-unix-4",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1d7Zj2r_b-lKJs_3s9ol4RJTwMq2zcQfO.jpg"
+          },
+          {
+            "id": "paper-reading-unix-5",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1N3j-gahPrJIYAqcayXAPSQbxE0dKUFO_.jpg"
+          },
+          {
+            "id": "paper-reading-unix-6",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1JAaTLWxfUiYrpbf0wPBb45YpG-Cra6zK.jpg"
+          },
+          {
+            "id": "paper-reading-unix-7",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1tKwwyuo5owV5pC6nXXwgAm0TnhNRMt-m.jpg"
+          },
+          {
+            "id": "paper-reading-unix-8",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/188_UAYPIaMVLjBz0AS4awFhDqvxZxt1V.jpg"
+          },
+          {
+            "id": "paper-reading-unix-9",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1gvnQIs161CWmAPn8_X_53ZO7W_kNN65v.jpg"
+          },
+          {
+            "id": "paper-reading-unix-10",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1c79nYUKJ4pIuYL57YLrYBbyzTCCY0Vb_.jpg"
+          },
+          {
+            "id": "paper-reading-unix-11",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1REPxW7oWfnWCrFwZVVS4zzr5QHiYDKKF.jpg"
+          },
+          {
+            "id": "paper-reading-unix-12",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1w9Ez7ifeCYTttwx5bWmt9A939Lxx1wkg.jpg"
+          },
+          {
+            "id": "paper-reading-unix-13",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1MffJK8rbteLCjRFBXvQe2zei7U8QoP3W.jpg"
+          },
+          {
+            "id": "paper-reading-unix-14",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1WiOCumzmi-w6_AtapEY9HzTrduC4Jk-3.jpg"
+          },
+          {
+            "id": "paper-reading-unix-15",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1JTfjQ8FKIQJm8ka_PKptnEqRwX6qaFsJ.jpg"
+          },
+          {
+            "id": "paper-reading-unix-16",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1FZBqyHP2poZNeJ8lLcUcjXfCF3sZu_r8.jpg"
+          },
+          {
+            "id": "paper-reading-unix-17",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1-OPpfdmOiIXqMu9weY4mRaXAjWelbdg5.jpg"
+          },
+          {
+            "id": "paper-reading-unix-18",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1qjFOl-8QEweJrQFNZp3NLOl93-7d9zxF.jpg"
+          },
+          {
+            "id": "paper-reading-unix-19",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1vfHlknPhfpMmI6eTGhwS6pXrVI_MoR9c.jpg"
+          },
+          {
+            "id": "paper-reading-unix-20",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1AaGHTLfem_v5K2WG1Ei_waX2rX2NueDk.jpg"
+          },
+          {
+            "id": "paper-reading-unix-21",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1bCZEY-h7t4Ix6Bz37KhyJ8xFyxq00JQE.jpg"
+          },
+          {
+            "id": "paper-reading-unix-22",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/15VZA083gQTu4zL3ZDH3dfbYTCGK56d-7.jpg"
+          },
+          {
+            "id": "paper-reading-unix-23",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1OqzP-YC2duEpCDMwEHYFGkTDHns0_A2Y.jpg"
+          },
+          {
+            "id": "paper-reading-unix-24",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/11w3oyznU6gg0N1cSZ6_yQjqpEkBtbyFe.jpg"
+          },
+          {
+            "id": "paper-reading-unix-25",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1u4M5l65sBs4rZ1lAVWgJh5TkzT1Y0rAP.jpg"
+          },
+          {
+            "id": "paper-reading-unix-26",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1h60IG-olJM-OLNCHgsjEax1f51xCAm-3.jpg"
+          },
+          {
+            "id": "paper-reading-unix-27",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/19HrLG4Ce-rWItbNK3QyMOkcrW3dxnn49.jpg"
+          },
+          {
+            "id": "paper-reading-unix-28",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1sYTyFtSPP9A_mWmtPeis2Bca2wbVREY4.jpg"
+          },
+          {
+            "id": "paper-reading-unix-29",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/15CSJrIe9yJcp0BeWWANB7-fEOXoiq0t3.jpg"
+          },
+          {
+            "id": "paper-reading-unix-30",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1J1x1PE6CkC-gtKdh_YKDeM-H8vEXFrxn.jpg"
+          },
+          {
+            "id": "paper-reading-unix-31",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1rqPKCGGwu-PBAsU800J-H45XFAynsM9X.jpg"
+          },
+          {
+            "id": "paper-reading-unix-32",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1DoNUAlgyUZ8Ao2iSusRTZzogw-QjN1hR.jpg"
+          },
+          {
+            "id": "paper-reading-unix-33",
+            "src": "https://sdwamjzykuuapxkbxbdb.supabase.co/storage/v1/object/public/fossc-photos/albums/paper-reading-unix/1Jnih8aYJxNFxrWNh_GZbGIZuHIgQfV1Z.jpg"
+          }
+        ]
+      }
+    ]
+  }
+}
